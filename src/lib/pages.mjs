@@ -406,7 +406,7 @@ export function about() {
     ${secHead('Who we are', 'One partner for your ideas and your business')}
     <div class="about-cols">
       <div class="prose">
-        <p>Leegtech is based at the Gincube Center in Gwalior, Madhya Pradesh, and works with clients across India, with support for international filings. We bring intellectual property, business registration and legal documentation under one roof, so the people we work with do not have to coordinate several advisers for one venture.</p>
+        <p>Leegtech is based in Gwalior, Madhya Pradesh, and works with clients across India, with support for international filings. We bring intellectual property, business registration and legal documentation under one roof, so the people we work with do not have to coordinate several advisers for one venture.</p>
         <p>On the intellectual property side, we handle <a href="/patent/">patents</a> (searches, drafting, filing, examination replies and international applications), <a href="/design/">industrial designs</a>, and <a href="/trademark-copyright/">trademarks and copyright</a>. On the business side, we support <a href="/business-tax/">company and LLP formation, tax registrations, startup and MSME registrations and compliance</a>, along with <a href="/legal/">legal drafting</a> such as agreements and policies.</p>
         <p>We also work with universities, research organisations and incubation centres on IPR awareness sessions, workshops and Faculty Development Programmes, helping researchers and students recognise and protect what they create.</p>
       </div>
