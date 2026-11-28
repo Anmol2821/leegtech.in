@@ -24,7 +24,7 @@ export const site = {
       id: 'neenu-jain', name: 'Dr. Neenu Jain', honorific: 'Dr.', givenName: 'Neenu', familyName: 'Jain', role: 'Head of Strategy & Operations', image: 'neenu-jain', w: 600, h: 600,
       credentials: 'MBBS, MD (Community Medicine)',
       bio: [
-        'Dr. Neenu Jain is a medical doctor, with an MBBS and an MD in Community Medicine, who leads business strategy and operations at Leegtech.',
+        'Dr. Neenu Jain is a doctor, with an MBBS and an MD in Community Medicine, who leads business strategy and operations at Leegtech.',
         'She shapes how the firm plans and runs its work, manages client relationships, and builds the processes that keep operations simple and dependable. Her training in community medicine, a field centred on planning, systems and outcomes, brings a structured approach to how Leegtech serves its clients.'
       ],
       focus: ['Business strategy', 'Operations and processes', 'Client management', 'Planning and delivery']
