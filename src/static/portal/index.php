@@ -27,7 +27,7 @@ function ppage(string $title, string $body, ?array $client = null): void {
     $msg = flash();
     echo '<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><title>' . h($title) . ' · Leegtech client portal</title>
-<link rel="stylesheet" href="/admin/admin.css?v=10"><link rel="icon" href="/favicon.ico"></head><body class="portal">'
+<link rel="stylesheet" href="/admin/admin.css?v=11"><link rel="icon" href="/favicon.ico"></head><body class="portal">'
     . ($client ? '<header class="bar"><span class="brand">Leegtech · ' . h(mb_strimwidth((string)$client['name'], 0, 30, '…')) . '</span>
         <form method="post"><input type="hidden" name="csrf" value="' . h($client['csrf']) . '"><button class="linkbtn" name="action" value="logout">Sign out</button></form></header>' : '')
     . '<main>' . ($msg ? '<p class="flash" role="status">' . h($msg) . '</p>' : '') . $body . '
@@ -110,6 +110,7 @@ foreach ($matters as $m) {
       <div class="top"><h2>' . h($m['applicant'] ?: ($m['title'] ?: ($m['service'] ?: 'Application'))) . '</h2><span class="badge ' . status_class((string)$m['status']) . '">' . h($m['closed'] ? 'Completed' : ($m['status'] ?: 'In progress')) . '</span></div>
       <p class="muted small">' . h(implode(' · ', array_filter([$m['service'], $m['title'] && $m['applicant'] ? $m['title'] : '', $m['app_no'] ? 'Application no. ' . $m['app_no'] : '', $m['filed_on'] ? 'Filed ' . date('j M Y', strtotime($m['filed_on'])) : '']))) . '</p>'
       . ($m['office_status'] ? '<p class="small"><span class="muted">Office status:</span> ' . h($m['office_status']) . '</p>' : '')
+      . official_status_button($m)
       . ($m['portal_note'] ? '<p class="note">' . nl2br(h($m['portal_note'])) . '</p>' : '')
       . ($dl ? '<h3>Coming up</h3><ul class="plain">' . $dl . '</ul>' : '')
       . ($m['amount'] ? '<h3>Fees</h3><p class="small">Fee ' . h(rupees((int)$m['amount'])) . ' · Received ' . h(rupees((int)$m['received'])) . ' · '

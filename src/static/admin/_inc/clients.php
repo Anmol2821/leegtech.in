@@ -416,7 +416,7 @@ function clients_page(string $p): void {
         ' . assign_card('<input type="hidden" name="matter_id" value="' . $mid . '"><input type="hidden" name="action" value="c_assign">', $m['assigned_to'] ? (int)$m['assigned_to'] : null, 'Handled by') . '
         <section class="card"><h2>Status</h2><form method="post" class="inline">' . $f . '<input type="hidden" name="action" value="c_status">
           <select name="status">' . opt_list(MATTER_STATUSES, $m['status']) . '</select><button class="btn">Update</button></form>
-          ' . ($m['office_status'] ? '<p class="small"><span class="muted">Office status:</span> ' . h($m['office_status']) . '</p>' : '') . '</section>
+          ' . ($m['office_status'] ? '<p class="small"><span class="muted">Office status:</span> ' . h($m['office_status']) . '</p>' : '') . official_status_button($m) . '</section>
         <section class="card"><h2>Deadlines</h2><ul class="dls">' . ($dl ?: '<li class="muted">No deadlines yet.</li>') . '</ul>
           <form method="post" class="stack addl">' . $f . '<input type="hidden" name="action" value="c_add_deadline">
             <div class="row2"><label>What<select name="kind">' . $kinds . '</select></label><label>Due on<input type="date" name="due_on" required></label></div>

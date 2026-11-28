@@ -13,6 +13,22 @@ const IP_TYPES = ['patent' => 'Patents', 'design' => 'Designs', 'trademark' => '
 const IP_DEFAULT_SERVICE = ['patent' => 'Patent Registration (Complete Specification & Grant)', 'design' => 'Indian Design Registration',
     'trademark' => 'Trademark Registration', 'copyright' => 'Indian Copyright Registration'];
 
+/** Official status pages (the owner's list). They do not accept the number in the link, so the number is shown to type in. */
+const OFFICIAL_STATUS = [
+    'patent' => 'https://iprsearch.ipindia.gov.in/PublicSearch/PublicationSearch/ApplicationStatus',
+    'design' => 'https://search.ipindia.gov.in/DesignApplicationStatus',
+    'trademark' => 'https://tmrsearch.ipindia.gov.in/estatus',
+    'copyright' => 'https://copyright.gov.in/frmStatusGenUser.aspx',
+];
+
+/** "Check official status" button for a matter, by its tab (patent / design / trademark / copyright). */
+function official_status_button(array $m): string {
+    $url = OFFICIAL_STATUS[$m['ip_type'] ?? ''] ?? null;
+    if (!$url) return '';
+    return '<div class="official"><a class="btn" href="' . h($url) . '" target="_blank" rel="noopener noreferrer">Check official status ↗</a>'
+        . ($m['app_no'] ? '<span class="small muted">Enter application no. <strong class="appno">' . h($m['app_no']) . '</strong> on the official site.</span>' : '') . '</div>';
+}
+
 function portfolio_migrate(PDO $db): void {
     $have = array_column($db->query('PRAGMA table_info(matters)')->fetchAll(), 'name');
     foreach (['ip_type' => 'TEXT', 'applicant' => 'TEXT', 'office_status' => 'TEXT'] as $c => $t)
