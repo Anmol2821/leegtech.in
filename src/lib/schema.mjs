@@ -50,9 +50,17 @@ export const websiteNode = () => ({
 });
 
 export const founderNode = () => ({
-  '@type': 'Person', '@id': FOUNDER, name: site.founder.name, jobTitle: 'Founder', worksFor: { '@id': ORG },
-  image: `${site.url}/assets/img/founder.webp`
+  '@type': 'Person', '@id': FOUNDER, name: site.founder.name, jobTitle: site.founder.role, worksFor: { '@id': ORG },
+  url: `${site.url}/about/`, image: `${site.url}/assets/img/founder.webp`,
+  knowsAbout: ['Patents', 'Patent drafting', 'Prior art search', 'Industrial designs', 'Trademarks', 'Copyright', 'Technology commercialisation', 'Intellectual property rights']
 });
+
+// Other leadership members (everyone in site.team except the founder).
+export const teamNodes = () => site.team.filter(t => t.id !== 'founder').map(t => ({
+  '@type': 'Person', '@id': `${site.url}/about/#${t.id}`, name: t.name.replace(/^Dr\. /, ''), honorificPrefix: t.honorific,
+  givenName: t.givenName, familyName: t.familyName, jobTitle: t.role, worksFor: { '@id': ORG }, url: `${site.url}/about/#${t.id}`,
+  image: `${site.url}/assets/img/${t.image}.webp`, ...(t.credentials ? { hasCredential: t.credentials.split(', ').map(c => ({ '@type': 'EducationalOccupationalCredential', credentialCategory: 'degree', name: c })) } : {})
+}));
 
 export const crumbsNode = (items) => ({
   '@type': 'BreadcrumbList',

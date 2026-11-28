@@ -6,7 +6,7 @@ import {
   breadcrumbs, secHead, faqList, serviceCard, ctaButtons, ctaBand, leadForm, stepsBlock, clientsStrip, usps
 } from './components.mjs';
 import { toolCards } from './tools.mjs';
-import { orgNode, websiteNode, founderNode, crumbsNode, faqNode, pageNode, serviceNode, articleNode, graph } from './schema.mjs';
+import { orgNode, websiteNode, founderNode, teamNodes, crumbsNode, faqNode, pageNode, serviceNode, articleNode, graph } from './schema.mjs';
 
 const img = (name, alt, { w, h, cls = '', eager = false, sizes = '(min-width: 900px) 50vw, 100vw', sm = true } = {}) =>
   `<img class="${cls}" src="/assets/img/${name}.webp"${sm ? ` srcset="/assets/img/${name}-sm.webp 600w, /assets/img/${name}.webp ${w}w" sizes="${sizes}"` : ''} alt="${esc(alt)}" width="${w}" height="${h}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
@@ -386,7 +386,7 @@ export function about() {
   const path = '/about/';
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'About Us', path }];
   const p = { path, title: 'About Leegtech: IP, Legal & Business Services', description: `Leegtech, founded by ${site.founder.name}, helps innovators, startups and businesses across India protect their ideas and grow.`, section: 'about', primaryImage: '/assets/img/founder.webp' };
-  p.schema = graph(base(), founderNode(), pageNode({ ...p, title: 'About Leegtech' }, 'AboutPage'), crumbsNode(crumbs));
+  p.schema = graph(base(), founderNode(), teamNodes(), pageNode({ ...p, title: 'About Leegtech' }, 'AboutPage'), crumbsNode(crumbs));
   const body = `
 <section class="page-hero">
   <div class="container ph-grid">
@@ -403,11 +403,28 @@ export function about() {
 
 <section class="section">
   <div class="container narrow">
-    <blockquote class="quote quote-lg"><p>“At Leegtech, we believe that every great innovation deserves strong protection and every business deserves a solid foundation for growth. Our goal is to simplify complex legal, intellectual property and compliance processes so that innovators and entrepreneurs can focus on what they do best: creating and growing.</p><p>We are committed to delivering professional, transparent and high-quality services that help our clients transform ideas into valuable assets and opportunities into successful businesses.”</p><footer><strong>${esc(site.founder.name)}</strong>, Founder, Leegtech</footer></blockquote>
+    <blockquote class="quote quote-lg"><p>“At Leegtech, we believe that every great innovation deserves strong protection and every business deserves a solid foundation for growth. Our goal is to simplify complex legal, intellectual property and compliance processes so that innovators and entrepreneurs can focus on what they do best: creating and growing.</p><p>We are committed to delivering professional, transparent and high-quality services that help our clients transform ideas into valuable assets and opportunities into successful businesses.”</p><footer><strong>${esc(site.founder.name)}</strong>, ${esc(site.founder.role)}, Leegtech</footer></blockquote>
   </div>
 </section>
 
-<section class="section section-soft">
+<section class="section section-soft" id="leadership">
+  <div class="container">
+    ${secHead('Leadership', 'The people behind Leegtech')}
+    <div class="team-grid">${site.team.map(t => `
+      <article class="team-card" id="${t.id}">
+        <div class="team-photo">${img(t.image, `${t.name}, ${t.role}, Leegtech`, { w: t.w, h: t.h, sm: false, sizes: '(min-width: 900px) 220px, 160px' })}</div>
+        <div class="team-body">
+          <h3>${esc(t.name)}</h3>
+          <p class="team-role">${esc(t.role)}${t.credentials ? ` <span class="team-cred">${esc(t.credentials)}</span>` : ''}</p>
+          ${t.bio.map(b => `<p>${esc(b)}</p>`).join('')}
+          <ul class="team-focus">${t.focus.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+        </div>
+      </article>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section class="section">
   <div class="container">
     ${secHead('What we stand for', 'Why clients choose Leegtech')}
     <div class="usp-grid usp-3">${usps.map(([ic, t, d]) => `<div class="usp"><span class="usp-ico">${icon(ic)}</span><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></div>`).join('')}</div>
@@ -431,7 +448,8 @@ export function about() {
     ${secHead('Company details', 'Leegtech at a glance')}
     <dl class="kv">
       <div><dt>Legal name</dt><dd>${esc(site.legalName)}</dd></div>
-      <div><dt>Founder</dt><dd>${esc(site.founder.name)}</dd></div>
+      <div><dt>Founder &amp; CEO</dt><dd>${esc(site.founder.name)}</dd></div>
+      <div><dt>Strategy &amp; Operations</dt><dd>Dr. Neenu Jain</dd></div>
       <div><dt>Office</dt><dd>${esc(site.address.display)}</dd></div>
       <div><dt>Registered address</dt><dd>${esc(site.registeredAddress)}</dd></div>
       <div><dt>Phone / WhatsApp</dt><dd><a href="tel:${site.phone}">${site.phoneDisplay}</a></dd></div>

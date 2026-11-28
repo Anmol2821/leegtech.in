@@ -536,3 +536,15 @@ h1,h2,h3,.crumbs li{overflow-wrap:break-word;hyphens:auto}
 .tool-box .field select,.tool-box .field input{font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:1.5px solid var(--rule);border-radius:12px;padding:12px 14px;width:100%;min-height:48px}
 .fc-total td{font-weight:900;color:var(--ink);background:var(--orange-l)}
 .sd-amt{font-size:1.05rem;color:var(--ink);background:var(--orange-l);padding:14px 16px;border-radius:12px}
+
+/* Leadership (about page) */
+.team-grid{display:grid;gap:24px}
+.team-card{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:start;background:#fff;border:1px solid var(--rule);border-radius:var(--radius);padding:28px;scroll-margin-top:100px}
+.team-photo img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center top;border-radius:18px}
+.team-body h3{margin:0 0 4px}
+.team-role{font-weight:700;color:var(--green);margin:0 0 12px}
+.team-cred{display:block;font-weight:600;color:var(--muted);font-size:.92rem;margin-top:2px}
+.team-body p{margin:0 0 10px}
+.team-focus{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:14px 0 0}
+.team-focus li{font-size:.85rem;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--soft-2);border:1px solid var(--rule)}
+@media (max-width:700px){.team-card{grid-template-columns:1fr;padding:20px;gap:16px}.team-photo img{max-width:160px}}
