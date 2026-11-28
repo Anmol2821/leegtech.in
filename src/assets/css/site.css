@@ -548,3 +548,10 @@ h1,h2,h3,.crumbs li{overflow-wrap:break-word;hyphens:auto}
 .team-focus{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:14px 0 0}
 .team-focus li{font-size:.85rem;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--soft-2);border:1px solid var(--rule)}
 @media (max-width:700px){.team-card{grid-template-columns:1fr;padding:20px;gap:16px}.team-photo img{max-width:160px}}
+
+.about-cols{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+.about-points{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.about-points li{background:var(--soft);border:1px solid var(--rule);border-radius:var(--radius);padding:18px 20px}
+.about-points strong{display:block;color:var(--ink);margin-bottom:4px}
+.about-points span{color:var(--ink-2)}
+@media (max-width:900px){.about-cols{grid-template-columns:1fr;gap:24px}}

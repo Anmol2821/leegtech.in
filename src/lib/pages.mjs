@@ -385,7 +385,7 @@ ${ctaBand()}`;
 export function about() {
   const path = '/about/';
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'About Us', path }];
-  const p = { path, title: 'About Leegtech: IP, Legal & Business Services', description: `Leegtech, founded by ${site.founder.name}, helps innovators, startups and businesses across India protect their ideas and grow.`, section: 'about', primaryImage: '/assets/img/founder.webp' };
+  const p = { path, title: 'About Leegtech: IP, Legal & Business Services', description: `Leegtech is a Gwalior-based firm for patents, designs, trademarks, copyright, business registration and compliance, founded by ${site.founder.name}.`, section: 'about', primaryImage: '/assets/img/founder.webp' };
   p.schema = graph(base(), founderNode(), teamNodes(), pageNode({ ...p, title: 'About Leegtech' }, 'AboutPage'), crumbsNode(crumbs));
   const body = `
 <section class="page-hero">
@@ -394,16 +394,28 @@ export function about() {
       ${breadcrumbs(crumbs)}
       <p class="eyebrow">About us</p>
       <h1>Innovation Protected. <span class="t-g">Business Empowered.</span></h1>
-      <p class="lead">Leegtech is your trusted partner for intellectual property and business registration services. We help innovators, startups, researchers and enterprises protect their ideas through patents, designs, trademarks and copyrights, while also supporting company formation, tax registrations and business compliance.</p>
-      <p>With a focus on expertise, reliability and timely execution, we make innovation protection and business growth simple and accessible.</p>
+      <p class="lead">Leegtech helps innovators, researchers, startups and businesses protect their ideas and set up their businesses on a sound legal footing, from the first patent search to company registration and ongoing compliance.</p>
+      <div class="btn-row"><a class="btn btn-primary" href="/services/" data-cta="about-hero">Explore our services</a><a class="btn btn-ghost" href="#leadership">Meet the team</a></div>
     </div>
-    <div class="ph-media portrait">${img('founder', `${site.founder.name}, Founder of Leegtech`, { w: 501, h: 516, sm: false, eager: true, sizes: '(min-width: 900px) 40vw, 100vw' })}</div>
+    <div class="ph-media"><img class="art" src="/assets/img/art/hub.svg" alt="Illustration of patents, trademarks, designs and business registration services" width="600" height="420" fetchpriority="high" decoding="async"></div>
   </div>
 </section>
 
 <section class="section">
-  <div class="container narrow">
-    <blockquote class="quote quote-lg"><p>“At Leegtech, we believe that every great innovation deserves strong protection and every business deserves a solid foundation for growth. Our goal is to simplify complex legal, intellectual property and compliance processes so that innovators and entrepreneurs can focus on what they do best: creating and growing.</p><p>We are committed to delivering professional, transparent and high-quality services that help our clients transform ideas into valuable assets and opportunities into successful businesses.”</p><footer><strong>${esc(site.founder.name)}</strong>, ${esc(site.founder.role)}, Leegtech</footer></blockquote>
+  <div class="container">
+    ${secHead('Who we are', 'One partner for your ideas and your business')}
+    <div class="about-cols">
+      <div class="prose">
+        <p>Leegtech is based at the Gincube Center in Gwalior, Madhya Pradesh, and works with clients across India, with support for international filings. We bring intellectual property, business registration and legal documentation under one roof, so the people we work with do not have to coordinate several advisers for one venture.</p>
+        <p>On the intellectual property side, we handle <a href="/patent/">patents</a> (searches, drafting, filing, examination replies and international applications), <a href="/design/">industrial designs</a>, and <a href="/trademark-copyright/">trademarks and copyright</a>. On the business side, we support <a href="/business-tax/">company and LLP formation, tax registrations, startup and MSME registrations and compliance</a>, along with <a href="/legal/">legal drafting</a> such as agreements and policies.</p>
+        <p>We also work with universities, research organisations and incubation centres on IPR awareness sessions, workshops and Faculty Development Programmes, helping researchers and students recognise and protect what they create.</p>
+      </div>
+      <ul class="about-points">
+        <li><strong>Who we work with</strong><span>Inventors, researchers and academic institutions, startups, MSMEs, established businesses and creators.</span></li>
+        <li><strong>How we work</strong><span>A free first consultation, a clear explanation of options, documents prepared and filed by our team, and status updates until the matter closes.</span></li>
+        <li><strong>What we will not do</strong><span>Promise outcomes. Grants, registrations and approvals are decided by the relevant authorities; official fees are charged at actuals.</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -425,6 +437,12 @@ export function about() {
 </section>
 
 <section class="section">
+  <div class="container narrow">
+    <blockquote class="quote quote-lg"><p>“At Leegtech, we believe that every great innovation deserves strong protection and every business deserves a solid foundation for growth. Our goal is to simplify complex legal, intellectual property and compliance processes so that innovators and entrepreneurs can focus on what they do best: creating and growing.</p><p>We are committed to delivering professional, transparent and high-quality services that help our clients transform ideas into valuable assets and opportunities into successful businesses.”</p><footer><strong>${esc(site.founder.name)}</strong>, ${esc(site.founder.role)}, Leegtech</footer></blockquote>
+  </div>
+</section>
+
+<section class="section section-soft">
   <div class="container">
     ${secHead('What we stand for', 'Why clients choose Leegtech')}
     <div class="usp-grid usp-3">${usps.map(([ic, t, d]) => `<div class="usp"><span class="usp-ico">${icon(ic)}</span><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></div>`).join('')}</div>
