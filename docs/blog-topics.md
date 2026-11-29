@@ -23,8 +23,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 ### Trademark & copyright
 - [x] Trademark objection reply: Section 9 vs Section 11 objections
 - [x] Trademark opposition in India: timeline and process
-- [ ] What happens at a trademark show-cause hearing?
-- [ ] Trademark renewal in India: deadlines and restoration
+- [x] What happens at a trademark show-cause hearing?
+- [x] Trademark renewal in India: deadlines and restoration
 - [ ] ™ vs ® symbols: when and how to use them in India
 - [ ] Can I trademark my business name and domain name?
 - [ ] Madrid Protocol: registering your trademark abroad from India
@@ -75,3 +75,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-11-27 | Design Registration in India: Process, Term and Documents | /blog/design-registration-india/ |
 | 2026-11-28 | Trademark Objection Reply: Section 9 vs Section 11 Objections | /blog/trademark-objection-section-9-vs-11/ |
 | 2026-11-28 | Trademark Opposition in India: Timeline and Process | /blog/trademark-opposition-india/ |
+| 2026-11-29 | Trademark Renewal in India: Deadlines and Restoration | /blog/trademark-renewal-india/ |
+| 2026-11-29 | What Happens at a Trademark Show-Cause Hearing? | /blog/trademark-show-cause-hearing-india/ |
