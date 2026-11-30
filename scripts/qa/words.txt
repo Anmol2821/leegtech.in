@@ -147,3 +147,7 @@ commercialise
 centred
 recognise
 summarises
+fide
+satyam
+infoway
+sifynet

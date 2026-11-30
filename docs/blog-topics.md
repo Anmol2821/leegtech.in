@@ -25,8 +25,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Trademark opposition in India: timeline and process
 - [x] What happens at a trademark show-cause hearing?
 - [x] Trademark renewal in India: deadlines and restoration
-- [ ] ™ vs ® symbols: when and how to use them in India
-- [ ] Can I trademark my business name and domain name?
+- [x] ™ vs ® symbols: when and how to use them in India
+- [x] Can I trademark my business name and domain name?
 - [ ] Madrid Protocol: registering your trademark abroad from India
 - [ ] Copyright registration for software in India
 - [ ] Copyright for logos: copyright, trademark or both?
@@ -77,3 +77,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-11-28 | Trademark Opposition in India: Timeline and Process | /blog/trademark-opposition-india/ |
 | 2026-11-29 | Trademark Renewal in India: Deadlines and Restoration | /blog/trademark-renewal-india/ |
 | 2026-11-29 | What Happens at a Trademark Show-Cause Hearing? | /blog/trademark-show-cause-hearing-india/ |
+| 2026-11-30 | ™ vs ® Symbols: When and How to Use Them in India | /blog/tm-vs-r-symbol-india/ |
+| 2026-11-30 | Can I Trademark My Business Name and Domain Name? | /blog/trademark-business-name-domain-india/ |
