@@ -58,9 +58,13 @@ Templates for each outreach type: `docs/seo/outreach-templates.md`.
 | 29 | Amity Innovation Incubator, Amity University Madhya Pradesh, Gwalior (amity.edu/gwalior/amity_innovation_incubator.aspx) | Campus incubator in Gwalior | Template 1: free IP basics workshop for incubatees; ask for event page or resource mention | ★★ | todo | |
 | 30 | MP Startup Centre / Startup MP portal (startup.mp.gov.in/support) | State start-up support platform; MP policy includes patent assistance for start-ups | Check whether the portal lists service providers or mentors; if so apply with the standard NAP. Template 2 | ★★ | todo | |
 | 31 | Apparel Incubation Centre, Gwalior (MP Government via IIDC with NIFT, announced 2026) | Fashion and apparel start-ups need trademarks and design registration | Once operational, use template 1 to offer a trademark and design session; ask for a resource mention | ★ | todo | |
+| 32 | eChai Gwalior founder community (echai.ventures/gwalior) | Free, open founder meetups and demo days in Gwalior | Template 1: offer a short "IP basics for founders" talk at a meetup or demo day; ask for an event page mention with a link | ★★ | todo | |
+| 33 | MSME Development and Facilitation Office, Gwalior (listed on dcmsme.gov.in) | Runs awareness programmes for local MSMEs | Template 1: offer an IPR awareness session for MSMEs; ask for a mention on the programme page. Do not imply any government affiliation | ★★ | todo | |
+| 34 | AgentCamp Gwalior / Global AI Community (luma.com event listing) | AI developers and students; ties in with our software and CRI Guidelines 2025 post | Template 1: offer a short session on protecting AI and software inventions; link to /blog/software-patent-india/ | ★ | todo | |
 
 ## Log
 | Date | Item | Note |
 |---|---|---|
 | 2026-11-21 | Tracker created | 27 opportunities researched |
 | 2026-11-23 | Weekly check | Added 28–31 (Jiwaji CII/IP Cell, Amity incubator, MP Startup portal, Apparel Incubation Centre). Note for #14: ABV-IIITM runs IPR FDPs (Jan 2025), a natural fit for an IP clinic offer |
+| 2026-11-30 | Weekly check | Added 32–34 (eChai Gwalior, MSME-DFO Gwalior, AgentCamp Gwalior) |
