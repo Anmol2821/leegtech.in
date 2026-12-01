@@ -4,7 +4,7 @@
 // "lower" = natural person / startup / small entity (and educational institution for patents;
 // individual / startup / small enterprise for trademarks). "others" = all other applicants.
 export const officialFees = {
-  verifiedOn: '2026-11-21',
+  verifiedOn: '2026-12-01',
   sources: {
     patents: 'https://ipindia.gov.in/frontend/pdf/forms_and_official_fees/Schedule_1.pdf',
     trademarks: 'https://ipindia.gov.in/pages/trade-marks/learn/forms-and-official-fees',
