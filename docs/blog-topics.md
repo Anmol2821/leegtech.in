@@ -27,10 +27,10 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Trademark renewal in India: deadlines and restoration
 - [x] ™ vs ® symbols: when and how to use them in India
 - [x] Can I trademark my business name and domain name?
-- [ ] Madrid Protocol: registering your trademark abroad from India
+- [x] Madrid Protocol: registering your trademark abroad from India
 - [ ] Copyright registration for software in India
 - [ ] Copyright for logos: copyright, trademark or both?
-- [ ] Well-known trademarks in India
+- [x] Well-known trademarks in India
 - [ ] Trademark for startups: when to file
 ### Business & tax
 - [ ] Startup India (DPIIT) recognition: eligibility and benefits
@@ -79,3 +79,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-11-29 | What Happens at a Trademark Show-Cause Hearing? | /blog/trademark-show-cause-hearing-india/ |
 | 2026-11-30 | ™ vs ® Symbols: When and How to Use Them in India | /blog/tm-vs-r-symbol-india/ |
 | 2026-11-30 | Can I Trademark My Business Name and Domain Name? | /blog/trademark-business-name-domain-india/ |
+| 2026-12-01 | Madrid Protocol: Registering Your Trademark Abroad from India | /blog/madrid-protocol-trademark-india/ |
+| 2026-12-01 | Well-Known Trademarks in India | /blog/well-known-trademarks-india/ |
