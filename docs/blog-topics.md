@@ -28,8 +28,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] ™ vs ® symbols: when and how to use them in India
 - [x] Can I trademark my business name and domain name?
 - [x] Madrid Protocol: registering your trademark abroad from India
-- [ ] Copyright registration for software in India
-- [ ] Copyright for logos: copyright, trademark or both?
+- [x] Copyright registration for software in India
+- [x] Copyright for logos: copyright, trademark or both?
 - [x] Well-known trademarks in India
 - [ ] Trademark for startups: when to file
 ### Business & tax
@@ -81,3 +81,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-11-30 | Can I Trademark My Business Name and Domain Name? | /blog/trademark-business-name-domain-india/ |
 | 2026-12-01 | Madrid Protocol: Registering Your Trademark Abroad from India | /blog/madrid-protocol-trademark-india/ |
 | 2026-12-01 | Well-Known Trademarks in India | /blog/well-known-trademarks-india/ |
+| 2026-12-02 | Copyright Registration for Software in India | /blog/software-copyright-registration-india/ |
+| 2026-12-02 | Copyright for Logos: Copyright, Trademark or Both? | /blog/logo-copyright-or-trademark-india/ |
