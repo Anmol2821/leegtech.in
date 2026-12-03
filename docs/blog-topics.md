@@ -31,7 +31,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Copyright registration for software in India
 - [x] Copyright for logos: copyright, trademark or both?
 - [x] Well-known trademarks in India
-- [ ] Trademark for startups: when to file
+- [x] Trademark for startups: when to file
 ### Business & tax
 - [ ] Startup India (DPIIT) recognition: eligibility and benefits
 - [ ] One Person Company (OPC): rules and when to choose it
@@ -50,7 +50,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [ ] Franchise agreements in India: key clauses
 - [ ] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters
-- [ ] Trademark coexistence agreements explained
+- [x] Trademark coexistence agreements explained
 - [ ] E-signatures on agreements in India: what's valid
 
 ## Published log
@@ -83,3 +83,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-01 | Well-Known Trademarks in India | /blog/well-known-trademarks-india/ |
 | 2026-12-02 | Copyright Registration for Software in India | /blog/software-copyright-registration-india/ |
 | 2026-12-02 | Copyright for Logos: Copyright, Trademark or Both? | /blog/logo-copyright-or-trademark-india/ |
+| 2026-12-03 | Trademark for Startups: When to File | /blog/trademark-for-startups-when-to-file/ |
+| 2026-12-03 | Trademark Coexistence Agreements Explained | /blog/trademark-coexistence-agreements-india/ |
