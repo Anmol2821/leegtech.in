@@ -46,7 +46,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 ### Legal
 - [ ] NDA in India: key clauses and enforceability
 - [ ] Are non-compete clauses enforceable in India?
-- [ ] IP assignment clauses in employment agreements
+- [x] IP assignment clauses in employment agreements
+- [x] Divisional patent applications in India (Section 16)
 - [ ] Franchise agreements in India: key clauses
 - [ ] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters
@@ -85,3 +86,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-02 | Copyright for Logos: Copyright, Trademark or Both? | /blog/logo-copyright-or-trademark-india/ |
 | 2026-12-03 | Trademark for Startups: When to File | /blog/trademark-for-startups-when-to-file/ |
 | 2026-12-03 | Trademark Coexistence Agreements Explained | /blog/trademark-coexistence-agreements-india/ |
+| 2026-12-04 | IP Assignment Clauses in Employment Agreements | /blog/ip-assignment-clauses-employment-agreements/ |
+| 2026-12-04 | Divisional Patent Applications in India | /blog/divisional-patent-application-india/ |
