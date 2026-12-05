@@ -48,6 +48,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [ ] Are non-compete clauses enforceable in India?
 - [x] IP assignment clauses in employment agreements
 - [x] Divisional patent applications in India (Section 16)
+- [x] Patent of addition in India (Sections 54 to 56)
+- [x] Patent grace period: Section 31 and Form 31
 - [ ] Franchise agreements in India: key clauses
 - [ ] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters
@@ -88,3 +90,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-03 | Trademark Coexistence Agreements Explained | /blog/trademark-coexistence-agreements-india/ |
 | 2026-12-04 | IP Assignment Clauses in Employment Agreements | /blog/ip-assignment-clauses-employment-agreements/ |
 | 2026-12-04 | Divisional Patent Applications in India | /blog/divisional-patent-application-india/ |
+| 2026-12-05 | Patent of Addition in India | /blog/patent-of-addition-india/ |
+| 2026-12-05 | Disclosed Your Invention Before Filing? The Patent Grace Period in India | /blog/patent-grace-period-india/ |
