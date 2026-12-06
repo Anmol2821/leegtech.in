@@ -50,6 +50,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Divisional patent applications in India (Section 16)
 - [x] Patent of addition in India (Sections 54 to 56)
 - [x] Patent grace period: Section 31 and Form 31
+- [x] Trademark assignment in India
+- [x] Patent assignment and licensing: recording with the Patent Office
 - [ ] Franchise agreements in India: key clauses
 - [ ] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters
@@ -92,3 +94,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-04 | Divisional Patent Applications in India | /blog/divisional-patent-application-india/ |
 | 2026-12-05 | Patent of Addition in India | /blog/patent-of-addition-india/ |
 | 2026-12-05 | Disclosed Your Invention Before Filing? The Patent Grace Period in India | /blog/patent-grace-period-india/ |
+| 2026-12-06 | Trademark Assignment in India: How to Transfer a Trademark | /blog/trademark-assignment-india/ |
+| 2026-12-06 | Patent Assignment and Licensing in India: Recording with the Patent Office | /blog/patent-assignment-licensing-india/ |

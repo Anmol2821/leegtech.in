@@ -157,3 +157,5 @@ redactions
 stylisation
 divisionals
 organisers
+licensor
+sublicensing
