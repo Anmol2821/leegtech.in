@@ -52,6 +52,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Patent grace period: Section 31 and Form 31
 - [x] Trademark assignment in India
 - [x] Patent assignment and licensing: recording with the Patent Office
+- [x] Patent infringement: rights, exceptions and remedies
+- [x] Trademark infringement vs passing off
 - [ ] Franchise agreements in India: key clauses
 - [ ] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters
@@ -96,3 +98,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-05 | Disclosed Your Invention Before Filing? The Patent Grace Period in India | /blog/patent-grace-period-india/ |
 | 2026-12-06 | Trademark Assignment in India: How to Transfer a Trademark | /blog/trademark-assignment-india/ |
 | 2026-12-06 | Patent Assignment and Licensing in India: Recording with the Patent Office | /blog/patent-assignment-licensing-india/ |
+| 2026-12-07 | Patent Infringement in India: Rights, Exceptions and Remedies | /blog/patent-infringement-remedies-india/ |
+| 2026-12-07 | Trademark Infringement vs Passing Off in India | /blog/trademark-infringement-vs-passing-off-india/ |

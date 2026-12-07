@@ -159,3 +159,6 @@ divisionals
 organisers
 licensor
 sublicensing
+bolar
+parte
+screenshots
