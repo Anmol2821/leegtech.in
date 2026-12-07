@@ -54,6 +54,14 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Patent assignment and licensing: recording with the Patent Office
 - [x] Patent infringement: rights, exceptions and remedies
 - [x] Trademark infringement vs passing off
+- [ ] Patent hearing after the FER: what happens and how to prepare (Patents Act s.14, s.80; rules 28A, 129A)
+- [ ] Compulsory licences in India: grounds and procedure (Patents Act s.84 to s.90)
+- [ ] Co-owned patents: rights of co-owners in India (Patents Act s.50)
+- [ ] Revocation of a patent in India: grounds under Section 64
+- [ ] Trademark rectification and removal for non-use (Trade Marks Act s.47, s.57)
+- [ ] Collective marks and certification marks in India (Trade Marks Act Chapters VIII and IX)
+- [ ] Design piracy: what counts as infringement of a registered design (Designs Act s.22)
+- [ ] Cancellation of a registered design (Designs Act s.19)
 - [ ] Franchise agreements in India: key clauses
 - [ ] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters

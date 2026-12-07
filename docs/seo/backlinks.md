@@ -62,9 +62,12 @@ Templates for each outreach type: `docs/seo/outreach-templates.md`.
 | 33 | MSME Development and Facilitation Office, Gwalior (listed on dcmsme.gov.in) | Runs awareness programmes for local MSMEs | Template 1: offer an IPR awareness session for MSMEs; ask for a mention on the programme page. Do not imply any government affiliation | ★★ | todo | |
 | 34 | AgentCamp Gwalior / Global AI Community (luma.com event listing) | AI developers and students; ties in with our software and CRI Guidelines 2025 post | Template 1: offer a short session on protecting AI and software inventions; link to /blog/software-patent-india/ | ★ | todo | |
 
+| 35 | MITS (Deemed University) Gwalior department IPR workshops (e.g. CSE mandatory IPR workshop, March 2026) | Departments run yearly mandatory IPR workshops for students | Template 1: offer to be a resource person for the next edition; ask for a mention in the event report or page | ★★ | todo | |
+| 36 | NLIU-DPIIT IPR Chair, National Law Institute University, Bhopal | Runs national IPR workshops (e.g. 10–11 Aug 2026) | Template 1 or 5: offer a practitioner session or short article on IP for startups and MSMEs in MP; ask for a resource link | ★★ | todo | |
 ## Log
 | Date | Item | Note |
 |---|---|---|
 | 2026-11-21 | Tracker created | 27 opportunities researched |
 | 2026-11-23 | Weekly check | Added 28–31 (Jiwaji CII/IP Cell, Amity incubator, MP Startup portal, Apparel Incubation Centre). Note for #14: ABV-IIITM runs IPR FDPs (Jan 2025), a natural fit for an IP clinic offer |
 | 2026-11-30 | Weekly check | Added 32–34 (eChai Gwalior, MSME-DFO Gwalior, AgentCamp Gwalior) |
+| 2026-12-07 | Weekly check | Added 35–36 (MITS department IPR workshops, NLIU-DPIIT IPR Chair Bhopal) |
