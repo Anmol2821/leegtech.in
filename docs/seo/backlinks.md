@@ -61,7 +61,6 @@ Templates for each outreach type: `docs/seo/outreach-templates.md`.
 | 32 | eChai Gwalior founder community (echai.ventures/gwalior) | Free, open founder meetups and demo days in Gwalior | Template 1: offer a short "IP basics for founders" talk at a meetup or demo day; ask for an event page mention with a link | ★★ | todo | |
 | 33 | MSME Development and Facilitation Office, Gwalior (listed on dcmsme.gov.in) | Runs awareness programmes for local MSMEs | Template 1: offer an IPR awareness session for MSMEs; ask for a mention on the programme page. Do not imply any government affiliation | ★★ | todo | |
 | 34 | AgentCamp Gwalior / Global AI Community (luma.com event listing) | AI developers and students; ties in with our software and CRI Guidelines 2025 post | Template 1: offer a short session on protecting AI and software inventions; link to /blog/software-patent-india/ | ★ | todo | |
-
 | 35 | MITS (Deemed University) Gwalior department IPR workshops (e.g. CSE mandatory IPR workshop, March 2026) | Departments run yearly mandatory IPR workshops for students | Template 1: offer to be a resource person for the next edition; ask for a mention in the event report or page | ★★ | todo | |
 | 36 | NLIU-DPIIT IPR Chair, National Law Institute University, Bhopal | Runs national IPR workshops (e.g. 10–11 Aug 2026) | Template 1 or 5: offer a practitioner session or short article on IP for startups and MSMEs in MP; ask for a resource link | ★★ | todo | |
 ## Log
