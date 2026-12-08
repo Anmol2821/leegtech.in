@@ -54,8 +54,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Patent assignment and licensing: recording with the Patent Office
 - [x] Patent infringement: rights, exceptions and remedies
 - [x] Trademark infringement vs passing off
-- [ ] Patent hearing after the FER: what happens and how to prepare (Patents Act s.14, s.80; rules 28A, 129A)
-- [ ] Compulsory licences in India: grounds and procedure (Patents Act s.84 to s.90)
+- [x] Patent hearing after the FER: what happens and how to prepare (Patents Act s.14, s.80; rules 28A, 129A)
+- [x] Compulsory licences in India: grounds and procedure (Patents Act s.84 to s.90)
 - [ ] Co-owned patents: rights of co-owners in India (Patents Act s.50)
 - [ ] Revocation of a patent in India: grounds under Section 64
 - [ ] Trademark rectification and removal for non-use (Trade Marks Act s.47, s.57)
@@ -108,3 +108,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-06 | Patent Assignment and Licensing in India: Recording with the Patent Office | /blog/patent-assignment-licensing-india/ |
 | 2026-12-07 | Patent Infringement in India: Rights, Exceptions and Remedies | /blog/patent-infringement-remedies-india/ |
 | 2026-12-07 | Trademark Infringement vs Passing Off in India | /blog/trademark-infringement-vs-passing-off-india/ |
+| 2026-12-08 | Patent Hearing After the FER: What Happens and How to Prepare | /blog/patent-hearing-after-fer-india/ |
+| 2026-12-08 | Compulsory Licences for Patents in India | /blog/compulsory-licence-patents-india/ |
