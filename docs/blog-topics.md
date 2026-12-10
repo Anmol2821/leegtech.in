@@ -58,8 +58,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Compulsory licences in India: grounds and procedure (Patents Act s.84 to s.90)
 - [x] Co-owned patents: rights of co-owners in India (Patents Act s.50)
 - [x] Revocation of a patent in India: grounds under Section 64
-- [ ] Trademark rectification and removal for non-use (Trade Marks Act s.47, s.57)
-- [ ] Collective marks and certification marks in India (Trade Marks Act Chapters VIII and IX)
+- [x] Trademark rectification and removal for non-use (Trade Marks Act s.47, s.57)
+- [x] Collective marks and certification marks in India (Trade Marks Act Chapters VIII and IX)
 - [ ] Design piracy: what counts as infringement of a registered design (Designs Act s.22)
 - [ ] Cancellation of a registered design (Designs Act s.19)
 - [ ] Franchise agreements in India: key clauses
@@ -112,3 +112,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-08 | Compulsory Licences for Patents in India | /blog/compulsory-licence-patents-india/ |
 | 2026-12-09 | Co-Owned Patents in India: Rights of Each Co-Owner | /blog/co-owned-patents-india/ |
 | 2026-12-09 | Revocation of a Patent in India: Grounds Under Section 64 | /blog/patent-revocation-india/ |
+| 2026-12-10 | Trademark Rectification and Removal for Non-Use in India | /blog/trademark-removal-non-use-rectification-india/ |
+| 2026-12-10 | Collective Marks and Certification Marks in India | /blog/collective-certification-marks-india/ |

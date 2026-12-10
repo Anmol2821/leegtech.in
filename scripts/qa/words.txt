@@ -164,3 +164,4 @@ parte
 screenshots
 summarised
 infringers
+authorises
