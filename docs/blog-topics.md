@@ -60,8 +60,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Revocation of a patent in India: grounds under Section 64
 - [x] Trademark rectification and removal for non-use (Trade Marks Act s.47, s.57)
 - [x] Collective marks and certification marks in India (Trade Marks Act Chapters VIII and IX)
-- [ ] Design piracy: what counts as infringement of a registered design (Designs Act s.22)
-- [ ] Cancellation of a registered design (Designs Act s.19)
+- [x] Design piracy: what counts as infringement of a registered design (Designs Act s.22)
+- [x] Cancellation of a registered design (Designs Act s.19)
 - [ ] Franchise agreements in India: key clauses
 - [ ] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters
@@ -114,3 +114,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-09 | Revocation of a Patent in India: Grounds Under Section 64 | /blog/patent-revocation-india/ |
 | 2026-12-10 | Trademark Rectification and Removal for Non-Use in India | /blog/trademark-removal-non-use-rectification-india/ |
 | 2026-12-10 | Collective Marks and Certification Marks in India | /blog/collective-certification-marks-india/ |
+| 2026-12-11 | Design Piracy in India: What Counts as Infringement of a Registered Design | /blog/design-piracy-infringement-india/ |
+| 2026-12-11 | Cancellation of a Registered Design in India | /blog/design-cancellation-india/ |
