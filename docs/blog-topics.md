@@ -62,6 +62,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Collective marks and certification marks in India (Trade Marks Act Chapters VIII and IX)
 - [x] Design piracy: what counts as infringement of a registered design (Designs Act s.22)
 - [x] Cancellation of a registered design (Designs Act s.19)
+- [x] Trademark licensing: registered users and permitted use (Trade Marks Act s.48 to s.55)
+- [x] Government use of patented inventions (Patents Act s.99 to s.103)
 - [ ] Franchise agreements in India: key clauses
 - [ ] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters
@@ -116,3 +118,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-10 | Collective Marks and Certification Marks in India | /blog/collective-certification-marks-india/ |
 | 2026-12-11 | Design Piracy in India: What Counts as Infringement of a Registered Design | /blog/design-piracy-infringement-india/ |
 | 2026-12-11 | Cancellation of a Registered Design in India | /blog/design-cancellation-india/ |
+| 2026-12-12 | Trademark Licensing in India: Registered Users and Permitted Use | /blog/trademark-licensing-registered-user-india/ |
+| 2026-12-12 | Government Use of Patented Inventions in India | /blog/government-use-of-patents-india/ |
