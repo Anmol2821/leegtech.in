@@ -20,23 +20,28 @@ Fix what you safely can, deploy with `npm run deploy` if anything in the repo ch
 4. **DNS (via https://dns.google/resolve):** `A leegtech.in = 46.202.161.99` (or the current IP in README),
    `www` → `leegtech.in`, MX `mx1/mx2.hostinger.com`, SPF includes `_spf.mail.hostinger.com`, the three
    `hostingermail-*._domainkey` CNAMEs. DNS is at GoDaddy: report changes, do not try to edit it.
-5. **Email plan:** Hostinger mail API `mail_orders_list` (see `scripts/deploy-hostinger.mjs` for how the
+5. **Hosting subscription (most important):** Hostinger billing API `billing_subscriptions_list` (server `billing`) and
+   hosting API `hosting_orders_list` (server `hosting`). The "Premium Web Hosting" subscription must be `active` with
+   auto-renew on, and the hosting order `active`. Warn loudly if it expires within 30 days, is not auto-renewed, or is
+   suspended: on 12 Dec 2026 it lapsed and took the website, the leegtech.in mailbox (free with hosting) and four other
+   sites offline for about two days. The free leegtech.in email expiry follows the hosting expiry.
+6. **Email plan:** Hostinger mail API `mail_orders_list` (see `scripts/deploy-hostinger.mjs` for how the
    Hostinger MCP client is used). Warn if the leegtech.in email order expires within 30 days or is not active,
    and if mailbox `info@leegtech.in` is not active.
-6. **Site checks:** `npm install`, `node build.mjs`, `node scripts/qa/check-site.mjs` (NO PROBLEMS),
+7. **Site checks:** `npm install`, `node build.mjs`, `node scripts/qa/check-site.mjs` (NO PROBLEMS),
    `python3 scripts/qa/spellcheck.py` (UNKNOWN WORDS: 0), devices check (`scripts/qa/devices.cjs` against a local
    server on port 8080).
-7. **Live = repo:** compare the live home page's CSS/JS file names with a fresh build; if they differ, deploy.
-8. **Blog task health:** the newest post in `docs/blog-topics.md` should be no older than 2 days; if older,
+8. **Live = repo:** compare the live home page's CSS/JS file names with a fresh build; if they differ, deploy.
+9. **Blog task health:** the newest post in `docs/blog-topics.md` should be no older than 2 days; if older,
    report it (the daily task may be failing). Keep at least 20 unpublished topics in the backlog; add new,
    relevant topics with real search demand if it runs low.
 
-9. **Link building:** read `docs/seo/backlinks.md`. Research 3–5 new, genuine opportunities (Gwalior/MP
+10. **Link building:** read `docs/seo/backlinks.md`. Research 3–5 new, genuine opportunities (Gwalior/MP
    institutions, incubators, startup communities, directories, journalist requests relevant to Indian IP and
    business registration). Verify each exists before adding it. Add them to the tracker with an angle and the
    matching template from `docs/seo/outreach-templates.md`, and list them in the report so the owner can send
    them. Never buy links or add the site to spammy directories.
-10. **Tools:** check `/tools/trademark-class-finder/` returns sensible classes for "tea", "software", "clothing" and
+11. **Tools:** check `/tools/trademark-class-finder/` returns sensible classes for "tea", "software", "clothing" and
     that `/tools/patent-deadline-calculator/` shows dates for a sample priority date.
 
 ## Monthly content review (1st of each month)
