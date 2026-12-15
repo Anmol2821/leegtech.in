@@ -43,6 +43,13 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [ ] LLP annual filings: Form 8 and Form 11 explained
 - [ ] ISO 9001 certification: process and choosing a certification body
 - [ ] Shops and Establishments registration in Madhya Pradesh
+- [ ] Private limited company registration in India: SPICe+ steps and documents
+- [ ] LLP registration in India: process, documents and the LLP agreement
+- [ ] Private limited company vs OPC vs LLP for a first-time founder
+- [ ] Income tax return filing for small businesses: which ITR form and due dates
+- [ ] TDS basics for small businesses and startups
+- [ ] GST composition scheme: who can opt in
+- [ ] DPIIT-recognised startups: tax exemption under Section 80-IAC
 ### Legal
 - [ ] NDA in India: key clauses and enforceability
 - [ ] Are non-compete clauses enforceable in India?
@@ -73,6 +80,12 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [ ] Stamp duty on agreements: why it matters
 - [x] Trademark coexistence agreements explained
 - [ ] E-signatures on agreements in India: what's valid
+- [ ] Employment agreements in India: key clauses for startups
+- [ ] Vendor and supplier agreements: clauses that protect your business
+- [ ] Legal notice in India: when to send one and what it should contain
+- [ ] Contract review checklist for small businesses
+- [ ] Share purchase vs asset purchase: acquiring a business in India
+- [ ] Indian Contract Act basics: when is an agreement legally enforceable?
 
 ## Published log
 | Date | Title | URL |

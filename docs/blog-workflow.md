@@ -1,6 +1,8 @@
 # Daily blog workflow (2 posts per run)
 
 ## 1. Pick topics
+- **Balance across services (owner's instruction, 15 Dec 2026):** Leegtech offers IP, business registration and tax, and legal drafting services, so the blog must cover all of them. Every run publishes **at least one post from "Business & tax" or "Legal"**, and never two IP posts on the same day while non-IP topics remain. Rotate: day A = 1 business/tax + 1 legal; day B = 1 IP (patent/design/trademark/copyright) + 1 business/tax or legal. Check the last few entries in the published log to decide which day it is.
+- Official sources for business/legal topics are reachable: MCA, Startup India/DPIIT, Udyam/MSME, GST portal/CBIC, FSSAI, India Code (Acts), Legislative Department, PRS. If a source still blocks automated access (e.g. MCA or Income Tax return 403), use the Act or Rules on India Code, or pick another topic; never write from memory.
 - Take the next 2 unpublished topics from `docs/blog-topics.md` (or add better ones with clear search demand in India). Never duplicate an existing post in `src/content/blog/` or overlap heavily with one.
 - Prefer topics that link naturally to a service page.
 
