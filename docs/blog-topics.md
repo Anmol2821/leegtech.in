@@ -66,6 +66,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Government use of patented inventions (Patents Act s.99 to s.103)
 - [x] Trademarks using people's names or chemical names (Trade Marks Act s.13, s.14)
 - [x] Patent publication: 18-month rule and early publication (Patents Act s.11A; rules 24, 24A)
+- [x] Withdrawing a patent application (Patents Act s.11B(4); rules 7(4A), 26)
+- [x] Series marks and associated trademarks (Trade Marks Act s.15, s.16)
 - [ ] Franchise agreements in India: key clauses
 - [ ] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters
@@ -124,3 +126,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-12 | Government Use of Patented Inventions in India | /blog/government-use-of-patents-india/ |
 | 2026-12-13 | Trademarks Using People's Names or Chemical Names in India | /blog/trademark-personal-names-chemical-names-india/ |
 | 2026-12-13 | Patent Publication in India: The 18-Month Rule and Early Publication | /blog/patent-publication-early-publication-india/ |
+| 2026-12-15 | Withdrawing a Patent Application in India | /blog/withdraw-patent-application-india/ |
+| 2026-12-15 | Series Marks and Associated Trademarks in India | /blog/series-associated-trademarks-india/ |
