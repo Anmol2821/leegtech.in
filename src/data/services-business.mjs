@@ -136,30 +136,31 @@ export default [
     name: 'Startup India (DPIIT) Recognition',
     short: 'Get DPIIT startup recognition and unlock government benefits.',
     metaTitle: 'Startup India Registration (DPIIT Recognition)',
-    metaDesc: 'Get DPIIT Startup India recognition for your Pvt Ltd, LLP or partnership firm. Eligibility check, application drafting and benefits guidance.',
+    metaDesc: 'Get DPIIT Startup India recognition for your Pvt Ltd, LLP, partnership firm or cooperative society. Eligibility check, application and benefits guidance.',
     keywords: ['Startup India registration', 'DPIIT recognition', 'startup certificate', 'DPIIT startup'],
     lead: 'DPIIT recognition makes your startup eligible for Startup India benefits, including reduced patent and trademark fees, faster patent examination and more.',
     overview: [
-      'The Department for Promotion of Industry and Internal Trade (DPIIT) recognises an entity as a startup if it is a private limited company, LLP or registered partnership firm, is within 10 years of incorporation, has an annual turnover that has not exceeded ₹100 crore in any financial year, and is working towards innovation or improvement of products, processes or services, or is a scalable business model with high potential for employment or wealth creation. Entities formed by splitting up or reconstructing an existing business are not eligible.',
+      'Under DPIIT notification G.S.R. 108(E) dated 4 February 2026, an entity is a startup if it is a private limited company, a registered partnership firm, an LLP, or a multi-state or State cooperative society; is within 10 years of incorporation or registration; has not had turnover above ₹200 crore in any financial year since then; and is working towards innovation, development or improvement of products, processes or services, or is a scalable business model with high potential for employment or wealth creation. A recognised Deep Tech Startup gets 20 years and a ₹300 crore turnover limit. Entities formed by splitting up or reconstructing an existing business are not eligible.',
       'Recognised startups can access benefits such as rebates on patent and trademark fees and expedited patent examination, self-certification under certain labour and environmental laws, relaxations in public procurement, and eligibility to apply for an income-tax holiday subject to separate approval by the Inter-Ministerial Board. A clear, well-written innovation description is key to a successful application.'
     ],
-    whoFor: ['Newly incorporated Pvt Ltd companies, LLPs and partnership firms', 'Founders planning patents or trademarks (fee benefits)', 'Startups planning to apply for government schemes and tenders'],
-    included: ['Eligibility check', 'Drafting the innovation and scalability description', 'Application on the Startup India portal', 'Recognition certificate', 'Guidance on IP benefits and tax exemption application'],
+    whoFor: ['Pvt Ltd companies, LLPs, registered partnership firms and cooperative societies', 'Deep tech ventures with long development timelines', 'Founders planning patents or trademarks (fee benefits)', 'Startups planning to apply for government schemes and tenders'],
+    included: ['Eligibility check', 'Drafting the innovation and scalability description', 'Online application through the DPIIT portal', 'Recognition certificate', 'Guidance on IP benefits and tax exemption application'],
     process: [
       ['Eligibility', 'Confirm entity type, age and turnover.'],
       ['Write-up', 'Prepare a strong innovation description.'],
-      ['Application', 'Apply on the Startup India portal.'],
+      ['Application', 'Apply online through the portal set up by DPIIT.'],
       ['Certificate', 'DPIIT recognition certificate issued.']
     ],
     documents: ['Certificate of Incorporation / Registration', 'Entity PAN', 'Director/partner details', 'Brief about the business, website or pitch deck', 'Patent/trademark details (if any)'],
     facts: [
-      ['Eligible entities', 'Private limited company, LLP or registered partnership firm'],
-      ['Age limit', 'Up to 10 years from incorporation/registration'],
-      ['Turnover limit', 'Not exceeding ₹100 crore in any financial year'],
+      ['Eligible entities', 'Private limited company, LLP, registered partnership firm or cooperative society'],
+      ['Age limit', 'Up to 10 years from incorporation/registration (20 years for Deep Tech Startups)'],
+      ['Turnover limit', 'Not exceeding ₹200 crore in any financial year (₹300 crore for Deep Tech Startups)'],
+      ['Legal basis', 'DPIIT notification G.S.R. 108(E), 4 February 2026'],
       ['Recognised by', 'DPIIT, Ministry of Commerce & Industry']
     ],
     faqs: [
-      ['Is a sole proprietorship eligible?', 'No. Only private limited companies, LLPs and registered partnership firms are eligible.'],
+      ['Is a sole proprietorship eligible?', 'No. Only private limited companies, registered partnership firms, LLPs and registered cooperative societies are eligible under G.S.R. 108(E).'],
       ['Does recognition automatically give tax exemption?', 'No. The income-tax holiday needs a separate application and approval by the Inter-Ministerial Board.']
     ],
     related: ['private-limited-company-registration', 'patent-registration', 'trademark-registration', 'msme-udyam-registration']

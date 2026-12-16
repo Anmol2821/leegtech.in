@@ -33,7 +33,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Well-known trademarks in India
 - [x] Trademark for startups: when to file
 ### Business & tax
-- [ ] Startup India (DPIIT) recognition: eligibility and benefits
+- [x] Startup India (DPIIT) recognition: eligibility and benefits
 - [ ] One Person Company (OPC): rules and when to choose it
 - [ ] Section 8 company vs trust vs society
 - [ ] Udyam (MSME) registration: classification and benefits
@@ -51,7 +51,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [ ] GST composition scheme: who can opt in
 - [ ] DPIIT-recognised startups: tax exemption under Section 80-IAC
 ### Legal
-- [ ] NDA in India: key clauses and enforceability
+- [x] NDA in India: key clauses and enforceability
 - [ ] Are non-compete clauses enforceable in India?
 - [x] IP assignment clauses in employment agreements
 - [x] Divisional patent applications in India (Section 16)
@@ -141,3 +141,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-13 | Patent Publication in India: The 18-Month Rule and Early Publication | /blog/patent-publication-early-publication-india/ |
 | 2026-12-15 | Withdrawing a Patent Application in India | /blog/withdraw-patent-application-india/ |
 | 2026-12-15 | Series Marks and Associated Trademarks in India | /blog/series-associated-trademarks-india/ |
+| 2026-12-16 | Startup India (DPIIT) Recognition: Eligibility and Benefits (2026 Rules) | /blog/startup-india-dpiit-recognition-eligibility/ |
+| 2026-12-16 | NDA in India: Key Clauses and Enforceability | /blog/nda-india-key-clauses-enforceability/ |
