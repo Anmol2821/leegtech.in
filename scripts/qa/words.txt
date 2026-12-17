@@ -167,3 +167,5 @@ infringers
 authorises
 defences
 demerger
+gstins
+karta

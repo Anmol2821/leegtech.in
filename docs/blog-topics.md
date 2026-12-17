@@ -36,7 +36,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Startup India (DPIIT) recognition: eligibility and benefits
 - [ ] One Person Company (OPC): rules and when to choose it
 - [ ] Section 8 company vs trust vs society
-- [ ] Udyam (MSME) registration: classification and benefits
+- [x] Udyam (MSME) registration: classification and benefits
 - [ ] GST registration: who must register and documents needed
 - [ ] FSSAI basic registration vs state licence vs central licence
 - [ ] Annual compliance calendar for private limited companies
@@ -75,6 +75,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Patent publication: 18-month rule and early publication (Patents Act s.11A; rules 24, 24A)
 - [x] Withdrawing a patent application (Patents Act s.11B(4); rules 7(4A), 26)
 - [x] Series marks and associated trademarks (Trade Marks Act s.15, s.16)
+- [x] Patent specifications and claims (Patents Act s.10)
 - [ ] Franchise agreements in India: key clauses
 - [ ] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters
@@ -143,3 +144,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-15 | Series Marks and Associated Trademarks in India | /blog/series-associated-trademarks-india/ |
 | 2026-12-16 | Startup India (DPIIT) Recognition: Eligibility and Benefits (2026 Rules) | /blog/startup-india-dpiit-recognition-eligibility/ |
 | 2026-12-16 | NDA in India: Key Clauses and Enforceability | /blog/nda-india-key-clauses-enforceability/ |
+| 2026-12-17 | Udyam (MSME) Registration: Classification and Benefits | /blog/udyam-msme-registration-classification-benefits/ |
+| 2026-12-17 | Patent Specifications and Claims in India: What Section 10 Requires | /blog/patent-specification-claims-india/ |
