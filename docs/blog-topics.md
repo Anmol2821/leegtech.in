@@ -37,7 +37,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [ ] One Person Company (OPC): rules and when to choose it
 - [ ] Section 8 company vs trust vs society
 - [x] Udyam (MSME) registration: classification and benefits
-- [ ] GST registration: who must register and documents needed
+- [x] GST registration: who must register and documents needed
 - [ ] FSSAI basic registration vs state licence vs central licence
 - [ ] Annual compliance calendar for private limited companies
 - [ ] LLP annual filings: Form 8 and Form 11 explained
@@ -77,7 +77,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Series marks and associated trademarks (Trade Marks Act s.15, s.16)
 - [x] Patent specifications and claims (Patents Act s.10)
 - [ ] Franchise agreements in India: key clauses
-- [ ] Cheque bounce notice under Section 138: timeline
+- [x] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters
 - [x] Trademark coexistence agreements explained
 - [ ] E-signatures on agreements in India: what's valid
@@ -146,3 +146,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-16 | NDA in India: Key Clauses and Enforceability | /blog/nda-india-key-clauses-enforceability/ |
 | 2026-12-17 | Udyam (MSME) Registration: Classification and Benefits | /blog/udyam-msme-registration-classification-benefits/ |
 | 2026-12-17 | Patent Specifications and Claims in India: What Section 10 Requires | /blog/patent-specification-claims-india/ |
+| 2026-12-18 | GST Registration in India: Who Must Register and When | /blog/gst-registration-who-must-register/ |
+| 2026-12-18 | Cheque Bounce Notice Under Section 138: The Timeline | /blog/cheque-bounce-section-138-timeline/ |

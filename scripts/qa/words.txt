@@ -169,3 +169,4 @@ defences
 demerger
 gstins
 karta
+cheques
