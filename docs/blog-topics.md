@@ -19,6 +19,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 ### Design
 - [x] Design registration in India: process, term and documents
 - [x] Design vs patent vs trademark for product companies (merged into /blog/patent-vs-trademark-vs-copyright-vs-design/)
+- [x] Copyright assignment and licensing in India: Section 19 (added 2026-12-19)
 - [ ] What is a utility model? German utility models for Indian businesses (blocked: dpma.de and gesetze-im-internet.de not reachable from the cloud environment; needs a primary source)
 ### Trademark & copyright
 - [x] Trademark objection reply: Section 9 vs Section 11 objections
@@ -86,7 +87,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [ ] Legal notice in India: when to send one and what it should contain
 - [ ] Contract review checklist for small businesses
 - [ ] Share purchase vs asset purchase: acquiring a business in India
-- [ ] Indian Contract Act basics: when is an agreement legally enforceable?
+- [x] Indian Contract Act basics: when is an agreement legally enforceable?
 
 ## Published log
 | Date | Title | URL |
@@ -148,3 +149,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-17 | Patent Specifications and Claims in India: What Section 10 Requires | /blog/patent-specification-claims-india/ |
 | 2026-12-18 | GST Registration in India: Who Must Register and When | /blog/gst-registration-who-must-register/ |
 | 2026-12-18 | Cheque Bounce Notice Under Section 138: The Timeline | /blog/cheque-bounce-section-138-timeline/ |
+| 2026-12-19 | Copyright Assignment and Licensing in India: What Section 19 Requires | /blog/copyright-assignment-licence-india/ |
+| 2026-12-19 | Indian Contract Act Basics: When Is an Agreement Legally Enforceable? | /blog/contract-act-when-agreement-enforceable/ |

@@ -170,3 +170,5 @@ demerger
 gstins
 karta
 cheques
+promisor
+compellable
