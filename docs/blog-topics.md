@@ -49,7 +49,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [ ] Private limited company vs OPC vs LLP for a first-time founder
 - [ ] Income tax return filing for small businesses: which ITR form and due dates
 - [ ] TDS basics for small businesses and startups
-- [ ] GST composition scheme: who can opt in
+- [x] GST composition scheme: who can opt in
 - [ ] DPIIT-recognised startups: tax exemption under Section 80-IAC
 ### Legal
 - [x] NDA in India: key clauses and enforceability
@@ -81,7 +81,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Cheque bounce notice under Section 138: timeline
 - [ ] Stamp duty on agreements: why it matters
 - [x] Trademark coexistence agreements explained
-- [ ] E-signatures on agreements in India: what's valid
+- [x] E-signatures on agreements in India: what's valid
 - [ ] Employment agreements in India: key clauses for startups
 - [ ] Vendor and supplier agreements: clauses that protect your business
 - [ ] Legal notice in India: when to send one and what it should contain
@@ -151,3 +151,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-18 | Cheque Bounce Notice Under Section 138: The Timeline | /blog/cheque-bounce-section-138-timeline/ |
 | 2026-12-19 | Copyright Assignment and Licensing in India: What Section 19 Requires | /blog/copyright-assignment-licence-india/ |
 | 2026-12-19 | Indian Contract Act Basics: When Is an Agreement Legally Enforceable? | /blog/contract-act-when-agreement-enforceable/ |
+| 2026-12-20 | GST Composition Scheme: Who Can Opt In and What It Means | /blog/gst-composition-scheme-who-can-opt/ |
+| 2026-12-20 | E-Signatures on Agreements in India: What Is Legally Valid? | /blog/e-signatures-agreements-india/ |

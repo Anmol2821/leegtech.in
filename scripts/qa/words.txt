@@ -172,3 +172,5 @@ karta
 cheques
 promisor
 compellable
+crypto
+masala
