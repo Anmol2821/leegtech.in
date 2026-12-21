@@ -20,6 +20,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Design registration in India: process, term and documents
 - [x] Design vs patent vs trademark for product companies (merged into /blog/patent-vs-trademark-vs-copyright-vs-design/)
 - [x] Copyright assignment and licensing in India: Section 19 (added 2026-12-19)
+- [x] Copyright term in India: Sections 22 to 29 (added 2026-12-21)
 - [ ] What is a utility model? German utility models for Indian businesses (blocked: dpma.de and gesetze-im-internet.de not reachable from the cloud environment; needs a primary source)
 ### Trademark & copyright
 - [x] Trademark objection reply: Section 9 vs Section 11 objections
@@ -79,7 +80,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Patent specifications and claims (Patents Act s.10)
 - [ ] Franchise agreements in India: key clauses
 - [x] Cheque bounce notice under Section 138: timeline
-- [ ] Stamp duty on agreements: why it matters
+- [x] Stamp duty on agreements: why it matters
 - [x] Trademark coexistence agreements explained
 - [x] E-signatures on agreements in India: what's valid
 - [ ] Employment agreements in India: key clauses for startups
@@ -153,3 +154,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-19 | Indian Contract Act Basics: When Is an Agreement Legally Enforceable? | /blog/contract-act-when-agreement-enforceable/ |
 | 2026-12-20 | GST Composition Scheme: Who Can Opt In and What It Means | /blog/gst-composition-scheme-who-can-opt/ |
 | 2026-12-20 | E-Signatures on Agreements in India: What Is Legally Valid? | /blog/e-signatures-agreements-india/ |
+| 2026-12-21 | How Long Does Copyright Last in India? Term for Each Type of Work | /blog/copyright-term-india/ |
+| 2026-12-21 | Stamp Duty on Agreements in India: Why It Matters | /blog/stamp-duty-agreements-india/ |
