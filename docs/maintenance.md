@@ -9,8 +9,9 @@ Fix what you safely can, deploy with `npm run deploy` if anything in the repo ch
 
 1. **Uptime (gentle):** do NOT crawl every sitemap URL. On 21 Dec 2026 a full-speed crawl of all ~130 URLs made
    Hostinger throttle the whole hosting account with HTTP 429 for about an hour, for all visitors and the other sites
-   on the account. Instead fetch a sample of about 15 URLs: the home page, /contact/, /about/, each category hub,
-   the tools hub, /blog/ and the newest 4 blog posts, with at least 3 seconds between requests, and expect 200.
+   on the account. Instead fetch a small sample: the home page, /contact/, the newest blog post and one Search Console
+   verification file, with at least 15 seconds between requests, and expect 200. (Even at 3 seconds apart,
+   the server began returning 429 after about 7 pages on 21 Dec 2026.)
    Link integrity across all pages is covered by `check-site.mjs` on the local build (step 7). If you get a 429,
    stop all requests to the site for 15 minutes, then retry one URL; never retry in a tight loop.
    Also confirm `https://leegtech.in/google049db8a1006dc535.html` and `/google8c276c0552068377.html` return 200: it keeps Google Search Console
