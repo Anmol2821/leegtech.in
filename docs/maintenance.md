@@ -7,10 +7,12 @@ Both run in the "Default" cloud environment, where the Hostinger API token is in
 ## Weekly health check (every Monday)
 Fix what you safely can, deploy with `npm run deploy` if anything in the repo changed, and report the rest.
 
-1. **Uptime:** fetch every URL in `https://leegtech.in/sitemap.xml` and expect 200. The environment's proxy
-   occasionally drops a request (HTTP 000/502); retry a URL up to 5 times before treating it as down.
-   Pace the sweep (about 1 request per second). Hostinger returns HTTP 429 (rate limited) to fast
-   crawls from this environment; on a 429 wait about 20 seconds and retry. A 429 is not an outage.
+1. **Uptime (gentle):** do NOT crawl every sitemap URL. On 21 Dec 2026 a full-speed crawl of all ~130 URLs made
+   Hostinger throttle the whole hosting account with HTTP 429 for about an hour, for all visitors and the other sites
+   on the account. Instead fetch a sample of about 15 URLs: the home page, /contact/, /about/, each category hub,
+   the tools hub, /blog/ and the newest 4 blog posts, with at least 3 seconds between requests, and expect 200.
+   Link integrity across all pages is covered by `check-site.mjs` on the local build (step 7). If you get a 429,
+   stop all requests to the site for 15 minutes, then retry one URL; never retry in a tight loop.
    Also confirm `https://leegtech.in/google049db8a1006dc535.html` and `/google8c276c0552068377.html` return 200: it keeps Google Search Console
    verified (source: `src/static/`). Never delete it.
    Also confirm `GET https://leegtech.in/api/lead.php` returns `{"ok":false,"error":"method"}` (the lead endpoint is
