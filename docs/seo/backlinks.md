@@ -63,6 +63,9 @@ Templates for each outreach type: `docs/seo/outreach-templates.md`.
 | 34 | AgentCamp Gwalior / Global AI Community (luma.com event listing) | AI developers and students; ties in with our software and CRI Guidelines 2025 post | Template 1: offer a short session on protecting AI and software inventions; link to /blog/software-patent-india/ | ★ | todo | |
 | 35 | MITS (Deemed University) Gwalior department IPR workshops (e.g. CSE mandatory IPR workshop, March 2026) | Departments run yearly mandatory IPR workshops for students | Template 1: offer to be a resource person for the next edition; ask for a mention in the event report or page | ★★ | todo | |
 | 36 | NLIU-DPIIT IPR Chair, National Law Institute University, Bhopal | Runs national IPR workshops (e.g. 10–11 Aug 2026) | Template 1 or 5: offer a practitioner session or short article on IP for startups and MSMEs in MP; ask for a resource link | ★★ | todo | |
+| 37 | AIC-RNTU Foundation, Atal Incubation Centre at Rabindranath Tagore University, Raisen (Bhopal) | Atal Innovation Mission-supported incubator (listed on aim.gov.in AIC list); runs incubation programmes and a FabLab for MP startups | Template 1: offer a free IP basics session for incubatees (trademarks, patent filing, DPIIT recognition); ask for a resource-partner mention | ★★★ | todo | |
+| 38 | SITEC (Start-up, Incubation and Technology Enablement Centre), PDPM IIITDM Jabalpur | Institute incubator with a published IPR policy covering technology transfer and IPR filing | Template 1: offer a session on prior-art search and patent drafting for student and faculty innovators; ask for a mention on the SITEC/IIC page | ★★ | todo | |
+| 39 | IIM Indore Incubation Foundation (Section 8 company under IIM Indore) | Supports startups in MP; listed on iimidr.ac.in | Template 2: request a listing as an IP and compliance resource for incubated startups, with a free trademark/DPIIT checklist session offer | ★★ | todo | |
 
 ## Log
 | Date | Item | Note |
@@ -71,3 +74,4 @@ Templates for each outreach type: `docs/seo/outreach-templates.md`.
 | 2026-11-23 | Weekly check | Added 28–31 (Jiwaji CII/IP Cell, Amity incubator, MP Startup portal, Apparel Incubation Centre). Note for #14: ABV-IIITM runs IPR FDPs (Jan 2025), a natural fit for an IP clinic offer |
 | 2026-11-30 | Weekly check | Added 32–34 (eChai Gwalior, MSME-DFO Gwalior, AgentCamp Gwalior) |
 | 2026-12-07 | Weekly check | Added 35–36 (MITS department IPR workshops, NLIU-DPIIT IPR Chair Bhopal) |
+| 2026-12-21 | Weekly check | Added 37–39 (AIC-RNTU Foundation, SITEC IIITDM Jabalpur, IIM Indore Incubation Foundation). 14 Dec check skipped during hosting outage |

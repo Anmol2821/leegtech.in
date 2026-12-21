@@ -9,6 +9,8 @@ Fix what you safely can, deploy with `npm run deploy` if anything in the repo ch
 
 1. **Uptime:** fetch every URL in `https://leegtech.in/sitemap.xml` and expect 200. The environment's proxy
    occasionally drops a request (HTTP 000/502); retry a URL up to 5 times before treating it as down.
+   Pace the sweep (about 1 request per second). Hostinger returns HTTP 429 (rate limited) to fast
+   crawls from this environment; on a 429 wait about 20 seconds and retry. A 429 is not an outage.
    Also confirm `https://leegtech.in/google049db8a1006dc535.html` and `/google8c276c0552068377.html` return 200: it keeps Google Search Console
    verified (source: `src/static/`). Never delete it.
    Also confirm `GET https://leegtech.in/api/lead.php` returns `{"ok":false,"error":"method"}` (the lead endpoint is
