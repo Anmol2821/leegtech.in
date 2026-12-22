@@ -41,7 +41,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Udyam (MSME) registration: classification and benefits
 - [x] GST registration: who must register and documents needed
 - [ ] FSSAI basic registration vs state licence vs central licence
-- [ ] Annual compliance calendar for private limited companies
+- [x] Annual compliance calendar for private limited companies
 - [ ] LLP annual filings: Form 8 and Form 11 explained
 - [ ] ISO 9001 certification: process and choosing a certification body
 - [ ] Shops and Establishments registration in Madhya Pradesh
@@ -84,7 +84,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Trademark coexistence agreements explained
 - [x] E-signatures on agreements in India: what's valid
 - [ ] Employment agreements in India: key clauses for startups
-- [ ] Vendor and supplier agreements: clauses that protect your business
+- [x] Vendor and supplier agreements: clauses that protect your business
 - [ ] Legal notice in India: when to send one and what it should contain
 - [ ] Contract review checklist for small businesses
 - [ ] Share purchase vs asset purchase: acquiring a business in India
@@ -156,3 +156,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-20 | E-Signatures on Agreements in India: What Is Legally Valid? | /blog/e-signatures-agreements-india/ |
 | 2026-12-21 | How Long Does Copyright Last in India? Term for Each Type of Work | /blog/copyright-term-india/ |
 | 2026-12-21 | Stamp Duty on Agreements in India: Why It Matters | /blog/stamp-duty-agreements-india/ |
+| 2026-12-22 | Annual Compliance for Private Limited Companies: Key Dates Under the Companies Act | /blog/private-limited-company-annual-compliance/ |
+| 2026-12-22 | Vendor and Supplier Agreements: Clauses That Protect Your Business | /blog/vendor-supplier-agreements-key-clauses/ |
