@@ -21,6 +21,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Design vs patent vs trademark for product companies (merged into /blog/patent-vs-trademark-vs-copyright-vs-design/)
 - [x] Copyright assignment and licensing in India: Section 19 (added 2026-12-19)
 - [x] Copyright term in India: Sections 22 to 29 (added 2026-12-21)
+- [x] Moral rights of authors: Section 57 (added 2026-12-23)
 - [ ] What is a utility model? German utility models for Indian businesses (blocked: dpma.de and gesetze-im-internet.de not reachable from the cloud environment; needs a primary source)
 ### Trademark & copyright
 - [x] Trademark objection reply: Section 9 vs Section 11 objections
@@ -85,7 +86,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] E-signatures on agreements in India: what's valid
 - [ ] Employment agreements in India: key clauses for startups
 - [x] Vendor and supplier agreements: clauses that protect your business
-- [ ] Legal notice in India: when to send one and what it should contain
+- [x] Legal notice in India: when to send one and what it should contain
 - [ ] Contract review checklist for small businesses
 - [ ] Share purchase vs asset purchase: acquiring a business in India
 - [x] Indian Contract Act basics: when is an agreement legally enforceable?
@@ -158,3 +159,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-21 | Stamp Duty on Agreements in India: Why It Matters | /blog/stamp-duty-agreements-india/ |
 | 2026-12-22 | Annual Compliance for Private Limited Companies: Key Dates Under the Companies Act | /blog/private-limited-company-annual-compliance/ |
 | 2026-12-22 | Vendor and Supplier Agreements: Clauses That Protect Your Business | /blog/vendor-supplier-agreements-key-clauses/ |
+| 2026-12-23 | Moral Rights of Authors in India: Section 57 of the Copyright Act | /blog/moral-rights-authors-india/ |
+| 2026-12-23 | Legal Notice in India: When to Send One and What It Should Contain | /blog/legal-notice-india-when-and-what/ |
