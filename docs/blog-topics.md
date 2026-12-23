@@ -89,6 +89,11 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Legal notice in India: when to send one and what it should contain
 - [ ] Contract review checklist for small businesses
 - [ ] Share purchase vs asset purchase: acquiring a business in India
+- [ ] Partnership firm registration: why it matters (Indian Partnership Act, Sections 58 and 69) (added 2026-12-23)
+- [ ] Limitation periods for recovering business dues (Limitation Act, 1963) (added 2026-12-23)
+- [ ] Rights of patentees under Section 48 and when protection starts (added 2026-12-23)
+- [ ] Rights of a registered trademark owner: Sections 28 and 29 (added 2026-12-23)
+- [ ] Consumer Protection Act, 2019: what businesses must know about consumer complaints (added 2026-12-23)
 - [x] Indian Contract Act basics: when is an agreement legally enforceable?
 
 ## Published log
