@@ -89,8 +89,8 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Legal notice in India: when to send one and what it should contain
 - [ ] Contract review checklist for small businesses
 - [ ] Share purchase vs asset purchase: acquiring a business in India
-- [ ] Partnership firm registration: why it matters (Indian Partnership Act, Sections 58 and 69) (added 2026-12-23)
-- [ ] Limitation periods for recovering business dues (Limitation Act, 1963) (added 2026-12-23)
+- [x] Partnership firm registration: why it matters (Indian Partnership Act, Sections 58 and 69) (added 2026-12-23)
+- [x] Limitation periods for recovering business dues (Limitation Act, 1963) (added 2026-12-23)
 - [ ] Rights of patentees under Section 48 and when protection starts (added 2026-12-23)
 - [ ] Rights of a registered trademark owner: Sections 28 and 29 (added 2026-12-23)
 - [ ] Consumer Protection Act, 2019: what businesses must know about consumer complaints (added 2026-12-23)
@@ -166,3 +166,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-22 | Vendor and Supplier Agreements: Clauses That Protect Your Business | /blog/vendor-supplier-agreements-key-clauses/ |
 | 2026-12-23 | Moral Rights of Authors in India: Section 57 of the Copyright Act | /blog/moral-rights-authors-india/ |
 | 2026-12-23 | Legal Notice in India: When to Send One and What It Should Contain | /blog/legal-notice-india-when-and-what/ |
+| 2026-12-24 | Partnership Firm Registration in India: Why It Matters | /blog/partnership-firm-registration-india/ |
+| 2026-12-24 | Time Limits for Recovering Business Dues in India: The Limitation Act | /blog/limitation-period-recovering-business-dues/ |
