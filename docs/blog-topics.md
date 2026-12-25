@@ -91,9 +91,14 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [ ] Share purchase vs asset purchase: acquiring a business in India
 - [x] Partnership firm registration: why it matters (Indian Partnership Act, Sections 58 and 69) (added 2026-12-23)
 - [x] Limitation periods for recovering business dues (Limitation Act, 1963) (added 2026-12-23)
-- [ ] Rights of patentees under Section 48 and when protection starts (added 2026-12-23)
-- [ ] Rights of a registered trademark owner: Sections 28 and 29 (added 2026-12-23)
-- [ ] Consumer Protection Act, 2019: what businesses must know about consumer complaints (added 2026-12-23)
+- [x] Rights of patentees under Section 48 and when protection starts (merged: covered in patent-infringement-remedies-india)
+- [x] Rights of a registered trademark owner: Sections 28 and 29 (merged: covered in trademark-infringement-vs-passing-off-india)
+- [x] Trademark fair use: Sections 30 and 35 (added 2026-12-25)
+- [x] Consumer Protection Act, 2019: what businesses must know about consumer complaints (added 2026-12-23)
+- [ ] Geographical indications in India: what can be registered and who can use a GI (GI Act, 1999) (added 2026-12-25)
+- [ ] Arbitration clauses in business contracts: Sections 7, 8 and 11 of the Arbitration Act (added 2026-12-25)
+- [ ] Which documents must be registered? Section 17 of the Registration Act (added 2026-12-25)
+- [ ] Getting a contract performed: specific performance under the Specific Relief Act (added 2026-12-25)
 - [x] Indian Contract Act basics: when is an agreement legally enforceable?
 
 ## Published log
@@ -168,3 +173,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-23 | Legal Notice in India: When to Send One and What It Should Contain | /blog/legal-notice-india-when-and-what/ |
 | 2026-12-24 | Partnership Firm Registration in India: Why It Matters | /blog/partnership-firm-registration-india/ |
 | 2026-12-24 | Time Limits for Recovering Business Dues in India: The Limitation Act | /blog/limitation-period-recovering-business-dues/ |
+| 2026-12-25 | When Using Someone Else's Trademark Is Allowed: Section 30 and Related Limits | /blog/trademark-fair-use-section-30-india/ |
+| 2026-12-25 | Consumer Protection Act, 2019: What Businesses Must Know About Consumer Complaints | /blog/consumer-protection-act-2019-businesses/ |
