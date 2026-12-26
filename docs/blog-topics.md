@@ -38,7 +38,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 ### Business & tax
 - [x] Startup India (DPIIT) recognition: eligibility and benefits
 - [ ] One Person Company (OPC): rules and when to choose it
-- [ ] Section 8 company vs trust vs society
+- [x] Section 8 company: objects, licence and restrictions (trust/society comparison left out: State laws)
 - [x] Udyam (MSME) registration: classification and benefits
 - [x] GST registration: who must register and documents needed
 - [ ] FSSAI basic registration vs state licence vs central licence
@@ -96,9 +96,11 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Trademark fair use: Sections 30 and 35 (added 2026-12-25)
 - [x] Consumer Protection Act, 2019: what businesses must know about consumer complaints (added 2026-12-23)
 - [ ] Geographical indications in India: what can be registered and who can use a GI (GI Act, 1999) (added 2026-12-25)
-- [ ] Arbitration clauses in business contracts: Sections 7, 8 and 11 of the Arbitration Act (added 2026-12-25)
+- [x] Arbitration clauses in business contracts: Sections 7, 8 and 11 of the Arbitration Act (added 2026-12-25)
 - [ ] Which documents must be registered? Section 17 of the Registration Act (added 2026-12-25)
 - [ ] Getting a contract performed: specific performance under the Specific Relief Act (added 2026-12-25)
+- [ ] Challenging an arbitral award: Section 34 of the Arbitration Act (added 2026-12-26)
+- [ ] Producer companies and nidhi companies: when they fit (Companies Act) (added 2026-12-26)
 - [x] Indian Contract Act basics: when is an agreement legally enforceable?
 
 ## Published log
@@ -175,3 +177,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-24 | Time Limits for Recovering Business Dues in India: The Limitation Act | /blog/limitation-period-recovering-business-dues/ |
 | 2026-12-25 | When Using Someone Else's Trademark Is Allowed: Section 30 and Related Limits | /blog/trademark-fair-use-section-30-india/ |
 | 2026-12-25 | Consumer Protection Act, 2019: What Businesses Must Know About Consumer Complaints | /blog/consumer-protection-act-2019-businesses/ |
+| 2026-12-26 | Section 8 Company in India: Objects, Licence and Key Restrictions | /blog/section-8-company-india/ |
+| 2026-12-26 | Arbitration Clauses in Business Contracts: What Indian Law Requires | /blog/arbitration-clause-business-contracts-india/ |
