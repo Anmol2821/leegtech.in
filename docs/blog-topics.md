@@ -37,7 +37,7 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Trademark for startups: when to file
 ### Business & tax
 - [x] Startup India (DPIIT) recognition: eligibility and benefits
-- [ ] One Person Company (OPC): rules and when to choose it
+- [x] One Person Company (OPC): rules and when to choose it
 - [x] Section 8 company: objects, licence and restrictions (trust/society comparison left out: State laws)
 - [x] Udyam (MSME) registration: classification and benefits
 - [x] GST registration: who must register and documents needed
@@ -98,10 +98,12 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Geographical indications in India: what can be registered and who can use a GI (GI Act, 1999) (added 2026-12-25)
 - [x] Arbitration clauses in business contracts: Sections 7, 8 and 11 of the Arbitration Act (added 2026-12-25)
 - [x] Which documents must be registered? Section 17 of the Registration Act (added 2026-12-25)
-- [ ] Getting a contract performed: specific performance under the Specific Relief Act (added 2026-12-25)
+- [x] Getting a contract performed: specific performance under the Specific Relief Act (added 2026-12-25)
 - [ ] Challenging an arbitral award: Section 34 of the Arbitration Act (added 2026-12-26)
 - [ ] Transfer of Property Act basics for business premises: sale, lease and mortgage (added 2026-12-27)
 - [ ] Copyright in software and databases in India (added 2026-12-27)
+- [ ] Injunctions in business disputes: temporary and perpetual (Specific Relief Act and CPC Order XXXIX) (added 2026-12-28)
+- [ ] Directors' duties under Section 166 of the Companies Act (added 2026-12-28)
 - [ ] Producer companies and nidhi companies: when they fit (Companies Act) (added 2026-12-26)
 - [x] Indian Contract Act basics: when is an agreement legally enforceable?
 
@@ -183,3 +185,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-26 | Arbitration Clauses in Business Contracts: What Indian Law Requires | /blog/arbitration-clause-business-contracts-india/ |
 | 2026-12-27 | Geographical Indications in India: What Can Be Registered and Who Can Use a GI | /blog/geographical-indications-india/ |
 | 2026-12-27 | Which Documents Must Be Registered? Section 17 of the Registration Act | /blog/documents-compulsory-registration-india/ |
+| 2026-12-28 | One Person Company (OPC) in India: How It Works Under the Companies Act | /blog/one-person-company-india/ |
+| 2026-12-28 | Getting a Contract Performed: Specific Performance Under the Specific Relief Act | /blog/specific-performance-contracts-india/ |
