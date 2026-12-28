@@ -66,6 +66,10 @@ Templates for each outreach type: `docs/seo/outreach-templates.md`.
 | 37 | AIC-RNTU Foundation, Atal Incubation Centre at Rabindranath Tagore University, Raisen (Bhopal) | Atal Innovation Mission-supported incubator (listed on aim.gov.in AIC list); runs incubation programmes and a FabLab for MP startups | Template 1: offer a free IP basics session for incubatees (trademarks, patent filing, DPIIT recognition); ask for a resource-partner mention | ★★★ | todo | |
 | 38 | SITEC (Start-up, Incubation and Technology Enablement Centre), PDPM IIITDM Jabalpur | Institute incubator with a published IPR policy covering technology transfer and IPR filing | Template 1: offer a session on prior-art search and patent drafting for student and faculty innovators; ask for a mention on the SITEC/IIC page | ★★ | todo | |
 | 39 | IIM Indore Incubation Foundation (Section 8 company under IIM Indore) | Supports startups in MP; listed on iimidr.ac.in | Template 2: request a listing as an IP and compliance resource for incubated startups, with a free trademark/DPIIT checklist session offer | ★★ | todo | |
+| 40 | IIT Indore incubation centre and Launchpad, Sinhasa IT Park, Indore (IIT Indore, DRISHTI CPS Foundation and MPSEDC, opened March 2026) | Deep-tech startups in AI, robotics, Industry 4.0 and health tech; reported by Free Press Journal | Template 1: offer an invention disclosure and patent-drafting basics session for incubated founders; ask for a resource mention | ★★ | todo | |
+| 41 | ROLTA Innovation and Incubation Centre, MANIT Bhopal (Section 8 incubator, listed on indiascienceandtechnology.gov.in) | Engineering and IT startups from MANIT and outside | Template 1: offer a prior-art search and patent filing workshop; ask to be listed as an IP resource | ★★ | todo | |
+| 42 | DAVV Incubation Centre, Indore (DST NIDHI i-TBI programme) | University incubator with ignition grants and mentoring for student startups | Template 1: offer an IP and company-registration basics session for the i-TBI cohort | ★★ | todo | |
+| 43 | Indore Smart Seed Incubation Centre (IIM Lucknow EIC with Indore Smart City Development Ltd, opened July 2026) | New incubator with around 150 seats; reported by Free Press Journal | Template 2: request a listing as an IP, startup registration and compliance resource for its startups | ★★ | todo | |
 
 ## Log
 | Date | Item | Note |
@@ -75,3 +79,4 @@ Templates for each outreach type: `docs/seo/outreach-templates.md`.
 | 2026-11-30 | Weekly check | Added 32–34 (eChai Gwalior, MSME-DFO Gwalior, AgentCamp Gwalior) |
 | 2026-12-07 | Weekly check | Added 35–36 (MITS department IPR workshops, NLIU-DPIIT IPR Chair Bhopal) |
 | 2026-12-21 | Weekly check | Added 37–39 (AIC-RNTU Foundation, SITEC IIITDM Jabalpur, IIM Indore Incubation Foundation). 14 Dec check skipped during hosting outage |
+| 2026-12-28 | Weekly check | Added 40–43 (IIT Indore Launchpad, MANIT ROLTA incubator, DAVV Incubation Centre, Indore Smart Seed Incubation Centre) |
