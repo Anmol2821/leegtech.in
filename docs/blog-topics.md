@@ -99,13 +99,15 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Arbitration clauses in business contracts: Sections 7, 8 and 11 of the Arbitration Act (added 2026-12-25)
 - [x] Which documents must be registered? Section 17 of the Registration Act (added 2026-12-25)
 - [x] Getting a contract performed: specific performance under the Specific Relief Act (added 2026-12-25)
-- [ ] Challenging an arbitral award: Section 34 of the Arbitration Act (added 2026-12-26)
+- [x] Challenging an arbitral award: Section 34 of the Arbitration Act (added 2026-12-26)
 - [ ] Transfer of Property Act basics for business premises: sale, lease and mortgage (added 2026-12-27)
 - [x] Copyright in software and databases in India (merged: covered in software-copyright-registration-india)
 - [x] Fair dealing and copyright exceptions: Section 52 (added 2026-12-29)
 - [ ] Injunctions in business disputes: temporary and perpetual (Specific Relief Act and CPC Order XXXIX) (added 2026-12-28)
 - [ ] Copyright infringement remedies in India: civil and criminal (Copyright Act Chapters XII and XIII) (added 2026-12-29)
-- [ ] Disqualification of directors: Section 164 of the Companies Act (added 2026-12-29)
+- [x] Disqualification of directors: Section 164 of the Companies Act (added 2026-12-29)
+- [ ] Enforcing an arbitral award in India: Section 36 and execution (added 2026-12-30)
+- [ ] Removal and resignation of directors: Sections 168 and 169 (added 2026-12-30)
 - [x] Directors' duties under Section 166 of the Companies Act (added 2026-12-28)
 - [ ] Producer companies and nidhi companies: when they fit (Companies Act) (added 2026-12-26)
 - [x] Indian Contract Act basics: when is an agreement legally enforceable?
@@ -192,3 +194,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-28 | Getting a Contract Performed: Specific Performance Under the Specific Relief Act | /blog/specific-performance-contracts-india/ |
 | 2026-12-29 | Fair Dealing and Other Copyright Exceptions in India: Section 52 Explained | /blog/fair-dealing-copyright-exceptions-india/ |
 | 2026-12-29 | Directors' Duties Under Section 166 of the Companies Act: A Plain Guide | /blog/directors-duties-section-166-india/ |
+| 2026-12-30 | Disqualification of Directors: Section 164 of the Companies Act Explained | /blog/director-disqualification-section-164-india/ |
+| 2026-12-30 | Challenging an Arbitral Award in India: Section 34 Grounds and Time Limits | /blog/challenging-arbitral-award-section-34-india/ |
