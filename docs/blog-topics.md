@@ -104,10 +104,12 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Copyright in software and databases in India (merged: covered in software-copyright-registration-india)
 - [x] Fair dealing and copyright exceptions: Section 52 (added 2026-12-29)
 - [ ] Injunctions in business disputes: temporary and perpetual (Specific Relief Act and CPC Order XXXIX) (added 2026-12-28)
-- [ ] Copyright infringement remedies in India: civil and criminal (Copyright Act Chapters XII and XIII) (added 2026-12-29)
+- [x] Copyright infringement remedies in India: civil and criminal (Copyright Act Chapters XII and XIII) (added 2026-12-29)
 - [x] Disqualification of directors: Section 164 of the Companies Act (added 2026-12-29)
 - [ ] Enforcing an arbitral award in India: Section 36 and execution (added 2026-12-30)
-- [ ] Removal and resignation of directors: Sections 168 and 169 (added 2026-12-30)
+- [x] Removal and resignation of directors: Sections 168 and 169 (added 2026-12-30)
+- [ ] Trademark rectification and removal for non-use: Sections 46 and 47 (added 2026-12-31)
+- [ ] Board meetings: notice, quorum and video conferencing under the Companies Act (added 2026-12-31)
 - [x] Directors' duties under Section 166 of the Companies Act (added 2026-12-28)
 - [ ] Producer companies and nidhi companies: when they fit (Companies Act) (added 2026-12-26)
 - [x] Indian Contract Act basics: when is an agreement legally enforceable?
@@ -196,3 +198,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-29 | Directors' Duties Under Section 166 of the Companies Act: A Plain Guide | /blog/directors-duties-section-166-india/ |
 | 2026-12-30 | Disqualification of Directors: Section 164 of the Companies Act Explained | /blog/director-disqualification-section-164-india/ |
 | 2026-12-30 | Challenging an Arbitral Award in India: Section 34 Grounds and Time Limits | /blog/challenging-arbitral-award-section-34-india/ |
+| 2026-12-31 | Copyright Infringement Remedies in India: Civil and Criminal Routes | /blog/copyright-infringement-remedies-india/ |
+| 2026-12-31 | Resignation and Removal of Directors: Sections 168 and 169 of the Companies Act | /blog/director-resignation-removal-india/ |
