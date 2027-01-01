@@ -67,5 +67,5 @@ export const site = {
     bingSiteVerification: '',
     facebookDomainVerification: ''
   },
-  lastReviewed: '2026-12-16'
+  lastReviewed: '2027-01-01'
 };
