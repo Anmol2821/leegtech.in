@@ -103,13 +103,15 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [ ] Transfer of Property Act basics for business premises: sale, lease and mortgage (added 2026-12-27)
 - [x] Copyright in software and databases in India (merged: covered in software-copyright-registration-india)
 - [x] Fair dealing and copyright exceptions: Section 52 (added 2026-12-29)
-- [ ] Injunctions in business disputes: temporary and perpetual (Specific Relief Act and CPC Order XXXIX) (added 2026-12-28)
+- [x] Injunctions in business disputes: temporary and perpetual (Specific Relief Act and CPC Order XXXIX) (added 2026-12-28)
 - [x] Copyright infringement remedies in India: civil and criminal (Copyright Act Chapters XII and XIII) (added 2026-12-29)
 - [x] Disqualification of directors: Section 164 of the Companies Act (added 2026-12-29)
 - [ ] Enforcing an arbitral award in India: Section 36 and execution (added 2026-12-30)
 - [x] Removal and resignation of directors: Sections 168 and 169 (added 2026-12-30)
 - [ ] Trademark rectification and removal for non-use: Sections 46 and 47 (added 2026-12-31)
-- [ ] Board meetings: notice, quorum and video conferencing under the Companies Act (added 2026-12-31)
+- [x] Board meetings: notice, quorum and video conferencing under the Companies Act (added 2026-12-31)
+- [ ] General meetings: notice, quorum and AGM basics for private companies (added 2027-01-01)
+- [ ] Passing off in India: protecting an unregistered brand (added 2027-01-01)
 - [x] Directors' duties under Section 166 of the Companies Act (added 2026-12-28)
 - [ ] Producer companies and nidhi companies: when they fit (Companies Act) (added 2026-12-26)
 - [x] Indian Contract Act basics: when is an agreement legally enforceable?
@@ -200,3 +202,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-30 | Challenging an Arbitral Award in India: Section 34 Grounds and Time Limits | /blog/challenging-arbitral-award-section-34-india/ |
 | 2026-12-31 | Copyright Infringement Remedies in India: Civil and Criminal Routes | /blog/copyright-infringement-remedies-india/ |
 | 2026-12-31 | Resignation and Removal of Directors: Sections 168 and 169 of the Companies Act | /blog/director-resignation-removal-india/ |
+| 2027-01-01 | Board Meetings Under the Companies Act: Notice, Quorum and Video Conferencing | /blog/board-meetings-companies-act-india/ |
+| 2027-01-01 | Injunctions in Business Disputes in India: Temporary and Perpetual | /blog/injunctions-business-disputes-india/ |
