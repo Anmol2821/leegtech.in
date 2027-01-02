@@ -108,10 +108,15 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 - [x] Disqualification of directors: Section 164 of the Companies Act (added 2026-12-29)
 - [ ] Enforcing an arbitral award in India: Section 36 and execution (added 2026-12-30)
 - [x] Removal and resignation of directors: Sections 168 and 169 (added 2026-12-30)
-- [ ] Trademark rectification and removal for non-use: Sections 46 and 47 (added 2026-12-31)
+- [x] Trademark rectification and removal for non-use: Sections 46 and 47 (merged: covered in trademark-removal-non-use-rectification-india)
+- [x] Plant variety protection under the PPV&FR Act (added 2027-01-02)
 - [x] Board meetings: notice, quorum and video conferencing under the Companies Act (added 2026-12-31)
-- [ ] General meetings: notice, quorum and AGM basics for private companies (added 2027-01-01)
-- [ ] Passing off in India: protecting an unregistered brand (added 2027-01-01)
+- [x] General meetings: notice, quorum and AGM basics for private companies (added 2027-01-01)
+- [ ] Semiconductor integrated circuit layout-designs: protection in India (SICLD Act, 2000) (added 2027-01-02)
+- [ ] Biological Diversity Act: approvals before patenting inventions using Indian biological resources (added 2027-01-02)
+- [ ] Striking off a company: closing a defunct private company (Companies Act Section 248) (added 2027-01-02)
+- [ ] Related party transactions in private companies: Section 188 basics (added 2027-01-02)
+- [x] Passing off in India: protecting an unregistered brand (merged: covered in trademark-infringement-vs-passing-off-india)
 - [x] Directors' duties under Section 166 of the Companies Act (added 2026-12-28)
 - [ ] Producer companies and nidhi companies: when they fit (Companies Act) (added 2026-12-26)
 - [x] Indian Contract Act basics: when is an agreement legally enforceable?
@@ -204,3 +209,5 @@ Mark a topic `[x]` when published and add it to the log below. Add new topics wi
 | 2026-12-31 | Resignation and Removal of Directors: Sections 168 and 169 of the Companies Act | /blog/director-resignation-removal-india/ |
 | 2027-01-01 | Board Meetings Under the Companies Act: Notice, Quorum and Video Conferencing | /blog/board-meetings-companies-act-india/ |
 | 2027-01-01 | Injunctions in Business Disputes in India: Temporary and Perpetual | /blog/injunctions-business-disputes-india/ |
+| 2027-01-02 | Plant Variety Protection in India: The PPV&FR Act for Breeders and Agri-Startups | /blog/plant-variety-protection-india/ |
+| 2027-01-02 | General Meetings of a Company: Notice, Shorter Notice and EGMs Explained | /blog/general-meetings-companies-act-india/ |
